@@ -1,0 +1,147 @@
+/* Прячем системные скроллбары, но оставляем прокрутку */
+html, body {
+    scrollbar-width: none; /* Для Firefox */
+    -ms-overflow-style: none; /* Для старых Edge */
+    overflow-x: hidden; /* Жестко убиваем нижний горизонтальный скролл */
+}
+
+/* Прячем скроллбар для Chrome, Safari и современных браузеров */
+html::-webkit-scrollbar,
+body::-webkit-scrollbar {
+    display: none;
+}
+body {
+    margin: 0;
+    background-color: #0c0c0c;
+    color: #f0f0f0;
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    -webkit-font-smoothing: antialiased;
+}
+
+/* Сбрасываем дефолтные ссылки */
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.container {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 0 4vw 100px;
+}
+
+/* Адекватная и красивая шапка */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 40px 0;
+    border-bottom: 1px solid #222;
+    margin-bottom: 80px;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: 500;
+    letter-spacing: 2px;
+    color: #fff;
+}
+
+.nav-links {
+    display: flex;
+    gap: 40px;
+}
+
+.nav-links a {
+    color: #888;
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+    color: #fff;
+}
+
+/* Главный экран - более собранный */
+.hero {
+    min-height: 40vh; /* Уменьшили высоту, чтобы проекты были видны сразу */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.hero-title {
+    font-size: clamp(3rem, 6vw, 7rem); /* Чуть уменьшили максимальный размер */
+    font-weight: 200;
+    line-height: 1;
+    text-transform: uppercase;
+    letter-spacing: -0.02em;
+    margin: 0;
+}
+
+.hero-subtitle {
+    font-size: 1.2rem;
+    font-weight: 300;
+    color: #888;
+    margin-top: 30px;
+    max-width: 500px;
+    line-height: 1.5;
+}
+
+/* Сетка проектов */
+.project-grid {
+    display: grid;
+    grid-template-columns: repeat(12, 1fr);
+    gap: 40px;
+    margin-top: 60px;
+}
+
+.project-card {
+    position: relative;
+    overflow: hidden;
+    cursor: pointer;
+}
+
+.project-card:nth-child(odd) { grid-column: 1 / 7; }
+.project-card:nth-child(even) { grid-column: 7 / 13; margin-top: 80px; }
+
+.image-wrapper {
+    width: 100%;
+    aspect-ratio: 4/5;
+    overflow: hidden;
+}
+
+.project-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.8s cubic-bezier(0.19, 1, 0.22, 1);
+}
+
+.project-card:hover .project-image {
+    transform: scale(1.05);
+}
+
+.project-info {
+    margin-top: 20px;
+}
+
+.project-title {
+    font-size: 1.5rem;
+    font-weight: 400;
+    margin: 0 0 5px 0;
+}
+
+.project-category {
+    font-size: 0.85rem;
+    color: #888;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+/* Класс для эффекта маски/раскрытия текста */
+.overflow-hidden {
+    overflow: hidden;
+    display: block;
+}

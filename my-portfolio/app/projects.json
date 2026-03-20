@@ -1,0 +1,47 @@
+[
+  {
+    "id": "scandi-light",
+    "title": "Скандинавский свет",
+    "category": "Interior Design",
+    "year": "2025",
+    "imageUrl": "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&q=80&w=1200",
+    "description": "Пространство, где главным материалом выступает естественный свет. Использование светлого дерева и льна.",
+    "tools": ["3ds Max", "Corona Render", "Photoshop"]
+  },
+  {
+    "id": "wabi-sabi-clay",
+    "title": "Глина и Тишина",
+    "category": "Architecture & Space",
+    "year": "2026",
+    "imageUrl": "https://images.unsplash.com/photo-1600607688969-a5bfcd646154?auto=format&fit=crop&q=80&w=1200",
+    "description": "Эстетика несовершенства. Проект вдохновлен философией ваби-саби: фактурная штукатурка, темное дерево и тени, создающие объем.",
+    "tools": ["Revit", "Lumion"]
+  },
+  {
+    "id": "brutalist-loft",
+    "title": "Бетонный лофт",
+    "category": "Interior Design",
+    "year": "2024",
+    "imageUrl": "https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&q=80&w=1200",
+    "description": "Сохранение индустриального наследия здания. Открытый бетон, металл и акцентная дизайнерская мебель.",
+    "tools": ["SketchUp", "V-Ray"]
+  },
+  {
+    "id": "japandi-house",
+    "title": "Дом Джапанди",
+    "category": "Interior Design",
+    "year": "2025",
+    "imageUrl": "https://www.prorabneva.ru/storage/post_content/March2023/kHCqvdTqyHFBbHLGh7bu.jpg",
+    "description": "Симбиоз японского минимализма и скандинавского уюта. Низкая мебель, натуральный камень и бумажные ширмы.",
+    "tools": ["ArchiCAD", "Corona Render"]
+  },
+  {
+    "id": "monochrome-workspace",
+    "title": "Монохромный офис",
+    "category": "Commercial",
+    "year": "2026",
+    "imageUrl": "https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&q=80&w=1200",
+    "description": "Рабочее пространство без визуального шума. Строгие линии, скрытое хранение и продуманная эргономика.",
+    "tools": ["Figma", "AutoCAD"]
+  }
+]
